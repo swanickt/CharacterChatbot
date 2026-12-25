@@ -3,7 +3,7 @@
 
 This project implements a fully functional character based chatbot application using the GPT-4o API. The project is
 implemented using Uncle Bob's Clean Architecture software design philosophy. As much as possible, we also tried to adhere to the SOLID design principles.
-Our main focus was the structure and organization of the code, not the GUI (clearly lol, yucky Java Swing) or the optimization of the bot responses. Note that
+Our main focus was the structure and organization of the code, not the GUI or the optimization of the bot responses. Note that
 the API key has been deactivated so to have a working version of the app after following the installation instructions, you would need to purchase your own key
 and set it as an environment variable.
 
